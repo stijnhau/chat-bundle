@@ -1,0 +1,6 @@
+error:
+  empty: 'Enter a message.'
+  too_long: "That's too long: use at most %max% characters."
+  too_fast: "You're sending messages too fast. Try again in a few minutes."
+  muted: "You're muted until %until%."
+  muted_reason: "You're muted until %until%: %reason%"

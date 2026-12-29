@@ -1,0 +1,6 @@
+error:
+  empty: 'Vul een bericht in.'
+  too_long: 'Dat is te lang: gebruik hoogstens %max% tekens.'
+  too_fast: 'Je stuurt te snel berichten. Probeer het over een paar minuten opnieuw.'
+  muted: 'Je kunt niets zeggen tot %until%.'
+  muted_reason: 'Je kunt niets zeggen tot %until%: %reason%'
